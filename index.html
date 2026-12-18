@@ -1,0 +1,22 @@
+<!doctype html><html lang=en><meta charset=utf-8><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Midnight Highway</title>
+<style>
+*{box-sizing:border-box;touch-action:none;user-select:none}body{margin:0;background:#090625;color:white;font:bold 16px Arial;overflow:hidden}canvas,main{position:absolute;inset:0;width:100%;height:100%}main{text-align:center;pointer-events:none}button{pointer-events:auto;font:900 italic 16px Arial;color:white;background:#100e30df;border:1px solid #918acc88;border-radius:10px;min-width:46px;height:46px;cursor:pointer}button:active{transform:scale(.95)}header,footer{position:absolute;left:4%;right:4%;top:max(4%,env(safe-area-inset-top));display:flex;align-items:center;gap:10px}header span{margin-right:auto;font: bold 14px monospace;letter-spacing:1px}b{color:#ffda54}svg{width:22px;vertical-align:middle;fill:none;stroke:currentColor;stroke-width:2}h1{position:absolute;top:13%;width:100%;margin:0;font:1000 italic min(12vh,13.7vw)/.86 Arial;letter-spacing:-.065em;transform:skew(-6deg) scaleX(1.16);filter:drop-shadow(0 4px #423188) drop-shadow(0 5px #0a082a)}i{display:block;background:linear-gradient(white 25%,#acc8ff 55%,#758cea 57%,white);color:transparent;background-clip:text;-webkit-text-stroke:1px white}i+i{background-image:linear-gradient(#fff6b2,#ff993d 48%,#ff435c 52%,#ff1973);-webkit-text-stroke:1px #ffbd70}section{position:absolute;bottom:5%;width:100%}#go{background:#ffdc49;color:#170b29;width:min(70vw,300px);height:clamp(46px,7vh,66px);font-size:21px;letter-spacing:1px;box-shadow:0 4px #ff803a,0 0 30px #ff655855;transform:skew(-8deg)}small{display:block;margin-top:17px;font: bold 13px monospace;color:#dedafa}footer{top:auto;bottom:5%}footer button{width:18vw;max-width:90px;height:68px;font-size:28px}#boost{margin-left:auto;color:#57faff;font-size:15px;width:26vw;border-color:cyan}#stats{position:absolute;top:15%;left:4%;text-align:left;font:italic 900 22px Arial;text-shadow:1px 2px 4px black}#veil{position:absolute;inset:0;background:#09072091}#garage{margin-left:10px}article{position:absolute;top:39%;width:100%;text-shadow:1px 2px 5px black}article button{margin:5px} [hidden]{display:none!important}@media(max-height:540px){small{display:none}header{top:3%}#stats{top:20%}footer button{height:50px}section{bottom:3%}article{top:36%}}
+@media(max-height:700px){section{bottom:2%}small{margin-top:9px}}@media(max-height:450px){h1{top:16%}article{top:38%}}</style>
+<canvas id="view"></canvas><main><div id="veil" hidden></div>
+<header><span> <b>♛ BEST</b> <output id="best"></output></span><button id="quality" aria-label="Graphics quality">HD</button><button id="sound" aria-label="Toggle sound"><svg viewBox="0 0 24 24"><path d="M3 9H7L13 4V20L7 15H3Z"/><path id="waves" d="M16 8Q20 12 16 16M19 5Q26 12 19 19"/></svg></button><button id="pause" hidden aria-label="Pause">Ⅱ</button></header>
+<div id="district">PALM BAY  •  OCEAN DRIVE</div><div id="lives"></div><div id="stats" hidden></div><h1 id="title"></h1><article id="info" hidden></article>
+<section id="menu"><button id="go">START ENGINE</button><button id="garage" aria-label="Garage"><svg viewBox="0 0 24 24"><path d="M2 19V8L12 2L22 8V19M6 20V10H18V20ZM6 14H18M6 17H18"/></svg></button><small id="hint"></small></section>
+<footer id="pads" hidden><button id="left" aria-label="Left">❮</button><button id="right" aria-label="Right">❯</button><button id="boost">⚡ NITRO</button></footer></main>
+<script src="game.js"></script></html>
+<style>
+#district{position:absolute;top:36%;width:100%;letter-spacing:3px;font:bold 12px monospace;text-shadow:0 2px 5px black}
+h1{transform:rotate(-5deg) scaleX(1.08);filter:drop-shadow(0 3px #160f2a) drop-shadow(0 3px #160f2a)}
+i{background:white;background-clip:text;-webkit-text-stroke:2px white}
+i+i{background-image:linear-gradient(#ffed9a,#ff736b,#ff42ac);-webkit-text-stroke:1px #ffae93}
+#go{background:#58ffcf;box-shadow:0 4px #16888b,0 0 22px #00ffcf44}
+#stats,#lives{left:auto;position:absolute;right:4%;top:max(14%,76px);font-size:clamp(15px,3vw,23px)}
+#lives{top:max(19%,108px);color:#ff7190;text-shadow:0 1px 4px black}
+#quality{font-size:13px}button{border-radius:14px}
+@media(max-aspect-ratio:3/4){#district{top:30%}h1{top:15%}}
+@media(max-height:500px){#district{display:none}#stats{top:22%}#lives{top:31%}}
+</style>
